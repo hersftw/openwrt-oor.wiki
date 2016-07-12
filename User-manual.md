@@ -1,4 +1,4 @@
 **User Manual**
 
-Test
+![LuCI Interface - Page 1](imgs/luci_2)
 
