@@ -32,3 +32,6 @@ The router will reboot itself and install OpenWrt on it. This installation may t
 
 [[imgs/luci3.png]]
 
+To fill this information up, contact with your LISP provider and they will send you the details. If you want to try LISP by yourself, the OOR team has a best-effort beta network you can join. Just email them saying that you want to try it out and they will tell you the necessary information.
+
+After the form is filled up, click on Save & Apply. The OOR service will be restarted and you will be enjoying multihoming.
