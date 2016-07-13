@@ -25,13 +25,22 @@ Now turn on your router, open your preferred browser and navigate to **192.168.1
 
 [[imgs/linksys1.png]]
 
-Click on the Connectivity link, on the left panel. It will take you to this configuration page:
+Click on the Connectivity link, on the left panel. 
+
+[[imgs/linksys2.png]]
+
+It will take you to this configuration page:
 
 [[imgs/linksys3.png]]
 
 Here you have to use the Manual upload button. It will show you a standard file manager screen, where you can pick the previously downloaded file.
 
-The router will then reboot itself and install OpenWrt. This installation may take some time, so don't panic. After it finishes, you can navigate to **192.168.1.1** again. Now you will see the web interface for OpenWrt. Mouse over the Network option and click **OOR Configuration**. The following page will be shown:
+The router will then reboot itself and install OpenWrt. This installation may take some time, so don't panic. After it finishes, you can navigate to **192.168.1.1** again. Now you will see the web interface for OpenWrt. 
+Mouse over the Network option and click **OOR Configuration**. 
+
+[[imgs/luci1.png]]
+
+The following page will be shown:
 
 [[imgs/luci2.png]]
 
