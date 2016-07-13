@@ -20,9 +20,7 @@ Now turn on your router. You should see this screen:
 
 [[imgs/linksys1.png]]
 
-Click on 
-
-[[imgs/linksys2.png]]
+Click on the Connectivity link, on the left panel. That will take you to this configuration page:
 
 [[imgs/linksys3.png]]
 
