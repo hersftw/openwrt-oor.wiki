@@ -5,7 +5,7 @@ You can follow these steps for a fast and easy way to use multihoming at home.
 * Download [this image](oor) 
 * Upload it via the original router firmware
 * Configure LISP parameters
-* Enjoy multihoming
+* Enjoy multihoming!
 
 **Router Model**
 
