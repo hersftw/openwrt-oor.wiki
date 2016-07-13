@@ -1,6 +1,6 @@
 **User Manual**
 
-If you want a fast and easy way to use multihoming at home, this are the steps you should follow. You will have to get the recommended router, download an installation image, upload it via the original router firmware, and finally installing OpenWrt.
+If you want a fast and easy way to use multihoming at home, this are the steps you should follow. You will have to get the recommended router, download an installation image, upload it via the original router firmware, and finally install OpenWrt.
 
 **Router Model**
 
@@ -8,7 +8,7 @@ This OpenWrt image is bounded to the Linksys WRT1200AC router, since it meets th
 
 [[imgs/router1.jpg]]
 
-Once you get your hands on it, connect your two internet cables to the ports shown below (Internet and Port 1).
+Once you get your hands on it, connect your two internet cables to the ports shown below (Internet and Port 1), and connect a cable to your PC in any of the free ports left.
 
 [[imgs/router2.jpg]]
 
@@ -16,17 +16,17 @@ Once you get your hands on it, connect your two internet cables to the ports sho
 
 The next step is downloading the image and prepare the router to load it. Head to this Github project page and download the **openwrt-oor.img** file.
 
-Now turn on your router, open your preffered browser and navigate to **192.168.1.1**. You should see this screen:
+Now turn on your router, open your preferred browser and navigate to **192.168.1.1**. You should see this screen:
 
 [[imgs/linksys1.png]]
 
-Click on the Connectivity link, on the left panel. That will take you to this configuration page:
+Click on the Connectivity link, on the left panel. It will take you to this configuration page:
 
 [[imgs/linksys3.png]]
 
 Here you have to use the Manual upload button. It will show you a standard file manager screen, where you will pick the previously downloaded file.
 
-The router will reboot itself and install OpenWrt on it. This installation may take some time, so don't panic. After it finishes, you can navigate to **192.168.1.1** again. Now you will see the web interface for OpenWrt. Mouse over the Network option and lick OOR Configuration. The following page will show:
+The router will then reboot itself and install OpenWrt on it. This installation may take some time, so don't panic. After it finishes, you can navigate to **192.168.1.1** again. Now you will see the web interface for OpenWrt. Mouse over the Network option and click **OOR Configuration**. The following page will be shown:
 
 [[imgs/luci2.png]]
 
