@@ -14,10 +14,13 @@ Once you get your hands on it, connect your two internet cables to the ports sho
 
 **OpenWrt image**
 
+The next step is downloading the image and prepare the router to load it. Head to this Github project page and download the **openwrt-oor.img** file.
 
-
+Now turn on your router. You should see this screen:
 
 [[imgs/linksys1.png]]
+
+Click on 
 
 [[imgs/linksys2.png]]
 
