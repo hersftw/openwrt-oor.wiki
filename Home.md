@@ -1,5 +1,7 @@
 **User Manual**
 
+[[imgs/router1.jpg]]
+
 ![Linksys WRT1200AC - Front image](imgs/router1.jpg)
 
 ![Linksys WRT1200AC - Back image](imgs/router2.jpg)
