@@ -1,8 +1,8 @@
 **User Manual**
 
-![Linksys WRT1200AC - Front image](imgs/router1.png)
+![Linksys WRT1200AC - Front image](imgs/router1.jpg)
 
-![Linksys WRT1200AC - Back image](imgs/router2.png)
+![Linksys WRT1200AC - Back image](imgs/router2.jpg)
 
 ![Linksys Interface - Page 1](imgs/linksys1.png)
 
