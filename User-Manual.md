@@ -9,7 +9,7 @@ You can follow these steps for a fast and easy way to use multihoming at home.
 
 **Router Model**
 
-This OpenWrt image is built for the Linksys WRT1200AC router, since it meets the requirements to support multihoming and to run the OOR daemon smoothly.
+The OpenWrt image is built for the Linksys WRT1200AC router, since it meets the requirements to support multihoming and to run the OOR daemon smoothly.
 
 [[imgs/router1.jpg]]
 
